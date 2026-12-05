@@ -36,14 +36,9 @@ body {
 }
 
 .C {
+  align-items: flex-start;
   display: flex;
   justify-content: center; /* Centers the row of boxes horizontally */
   gap: 20px;               /* Adds clean spacing between the boxes */
   flex-wrap: wrap;         /* Optional: lets boxes drop to a new row on small screens */
-}
-
-.D p{
-  text-align: center;
-  line-height: 1.5;
-
 }
