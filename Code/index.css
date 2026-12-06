@@ -13,13 +13,14 @@ body {
 .H {
     text-align: center;
     color: black; 
+    font-family: 'Inter', sans-serif;
     font-size: 50px;
 }
 
 .Hh {
     text-align: center;
     color: black; 
-    font-size: 20px;
+    font-size: 16px;
     font-weight: 600;
 }
 
@@ -29,7 +30,7 @@ body {
     min-height: 10px;
     padding: 10px 8px;
     box-sizing: border-box;
-    font-family: "Source Sans 3", sans-serif;
+    font-family: 'Poppins', sans-serif;
     background: linear-gradient(to bottom, rgb(84, 186, 255), rgb(0, 162, 255));
     border: 3px solid black;
     border-radius: 12px;
@@ -38,7 +39,7 @@ body {
 .C {
   align-items: flex-start;
   display: flex;
-  justify-content: center; /* Centers the row of boxes horizontally */
-  gap: 20px;               /* Adds clean spacing between the boxes */
-  flex-wrap: wrap;         /* Optional: lets boxes drop to a new row on small screens */
+  justify-content: center;
+  gap: 20px;             
+  flex-wrap: wrap;        
 }

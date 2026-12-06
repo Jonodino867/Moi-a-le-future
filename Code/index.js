@@ -1,12 +1,18 @@
 const Place = document.getElementById("Place");
 const Employment = document.getElementById("Employment");
 const PassTimes = document.getElementById("PassTimes");
+const Education = document.getElementById("Education");
+const LifeGoals = document.getElementById("LifeGoals");
 const PlaceDropdown = document.createElement("div");
 const EmploymentDropdown = document.createElement("div");
 const PassTimesDropdown = document.createElement("div");
+const EducationDropdown = document.createElement("div");
+const LifeGoalsDropdown = document.createElement("div");
 const PlaceImage = document.createElement("img");
 const EmploymentImage = document.createElement("img");
 const PassTimesImage = document.createElement("img");
+const EducationImage = document.createElement("img");
+const LifeGoalsImage = document.createElement("img");
 
 PlaceImage.style.width = "90%";
 PlaceImage.style.height = "auto";
@@ -28,13 +34,19 @@ EmploymentDropdown.style.borderRadius = "12px";
 EmploymentDropdown.style.textAlign = "center";
 EmploymentDropdown.textContent = "Je serai biologiste marin et entrepreneur. Je posséderai une usine qui fabrique de la mémoire vive (RAM) qui fait 1 000$ par l'heur";
 
+EducationDropdown.style.backgroundColor = "rgb(84, 186, 255)";
+EducationDropdown.style.border = "2px solid black";
+EducationDropdown.style.borderRadius = "12px";
+EducationDropdown.style.textAlign = "center";
+EducationDropdown.textContent = "J'étudierai la biologie marine à l'Université Dalhousie. J'aurai besoin d'apprendre comment fabriquer des barrettes de RAM et les vendre.";
+
 EmploymentImage.style.width = "90%";
 EmploymentImage.style.height = "auto";
 EmploymentImage.style.border = "2px solid black";
 EmploymentImage.style.borderRadius = "8px";
 EmploymentImage.style.display = "block";
 EmploymentImage.style.margin = "12px auto 0";
-EmploymentImage.src = "../Assets/Images/FactoryNoBackgroundForSchoolProject.png";
+EmploymentImage.src = "../Assets/Images/FactoryForSchoolProject.png";
 
 PassTimesDropdown.style.backgroundColor = "rgb(84, 186, 255)";
 PassTimesDropdown.style.border = "2px solid black";
@@ -49,6 +61,28 @@ PassTimesImage.style.borderRadius = "8px";
 PassTimesImage.style.display = "block";
 PassTimesImage.style.margin = "12px auto 0";
 PassTimesImage.src = "../Assets/Images/PianoPlaceholder.jpg";
+
+EducationImage.style.width = "90%";
+EducationImage.style.height = "auto";
+EducationImage.style.border = "2px solid black";
+EducationImage.style.borderRadius = "8px";
+EducationImage.style.display = "block";
+EducationImage.style.margin = "12px auto 0";
+EducationImage.src = "../Assets/Images/SchoolForSchoolProject.png";
+
+LifeGoalsDropdown.style.backgroundColor = "rgb(84, 186, 255)";
+LifeGoalsDropdown.style.border = "2px solid black";
+LifeGoalsDropdown.style.borderRadius = "12px";
+LifeGoalsDropdown.style.textAlign = "center";
+LifeGoalsDropdown.textContent = "Mes buts dans la vie seront d'avoir beaucoup d'argent et de posséder un avion. J'aimerais piloter mon avion.";
+
+LifeGoalsImage.style.width = "90%";
+LifeGoalsImage.style.height = "auto";
+LifeGoalsImage.style.border = "2px solid black";
+LifeGoalsImage.style.borderRadius = "8px";
+LifeGoalsImage.style.display = "block";
+LifeGoalsImage.style.margin = "12px auto 0";
+LifeGoalsImage.src = "../Assets/Images/AirplaneForSchoolProject.jpeg";
 
 Place.addEventListener("mouseenter", () => {
     Place.style.background = "rgb(162, 227, 255)";
@@ -84,4 +118,28 @@ PassTimes.addEventListener("mouseleave", () => {
     PassTimesDropdown.remove();
     PassTimesImage.remove()
     PassTimes.style.background = "linear-gradient(to bottom, rgb(84, 186, 255), rgb(0, 162, 255))";
+});
+
+Education.addEventListener("mouseenter", () => {
+    Education.style.background = "rgb(162, 227, 255)";
+    Education.appendChild(EducationDropdown);
+    Education.appendChild(EducationImage);
+});
+
+Education.addEventListener("mouseleave", () => {
+    EducationDropdown.remove();
+    EducationImage.remove();
+    Education.style.background = "linear-gradient(to bottom, rgb(84, 186, 255), rgb(0, 162, 255))";
+});
+
+LifeGoals.addEventListener("mouseenter", () => {
+    LifeGoals.style.background = "rgb(162, 227, 255)";
+    LifeGoals.appendChild(LifeGoalsDropdown);
+    LifeGoals.appendChild(LifeGoalsImage);
+});
+
+LifeGoals.addEventListener("mouseleave", () => {
+    LifeGoalsDropdown.remove();
+    LifeGoalsImage.remove();
+    LifeGoals.style.background = "linear-gradient(to bottom, rgb(84, 186, 255), rgb(0, 162, 255))";
 });
