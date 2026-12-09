@@ -1,45 +1,122 @@
 html, body {
   margin: 0;
   min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
 }
 
 body {
-  background: linear-gradient(to bottom, rgb(130, 200, 230), rgb(230, 244, 250));
+  background: linear-gradient(135deg, rgb(130, 200, 230), rgb(225, 242, 250));
   background-repeat: no-repeat;
   background-attachment: fixed;
 }
 
+/* Heading Strip */
+.top-banner {
+  background: linear-gradient(90deg, #0b2545, #134074);
+  color: white;
+  text-align: center;
+  padding: 28px 20px;
+  border-bottom: 4px solid #00a2ff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  margin-bottom: 40px;
+}
 
 .H {
-    text-align: center;
-    color: black; 
-    font-family: 'Inter', sans-serif;
-    font-size: 50px;
+  margin: 0;
+  color: white; 
+  font-family: 'Inter', sans-serif;
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: 1px;
 }
 
-.Hh {
-    text-align: center;
-    color: black; 
-    font-size: 16px;
-    font-weight: 600;
+.subtitle {
+  margin: 8px 0 0;
+  font-size: 16px;
+  color: #a2e3ff;
+  letter-spacing: 0.5px;
 }
 
-.D{
-    width: 186px;
-    max-width: 100%;
-    min-height: 10px;
-    padding: 10px 8px;
-    box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
-    background: linear-gradient(to bottom, rgb(84, 186, 255), rgb(0, 162, 255));
-    border: 3px solid black;
-    border-radius: 12px;
-}
-
+/* Card Container */
 .C {
+  flex: 1;
   align-items: flex-start;
   display: flex;
   justify-content: center;
-  gap: 20px;             
-  flex-wrap: wrap;        
+  gap: 24px;             
+  flex-wrap: wrap;
+  padding: 0 20px 50px;
+}
+
+/* Individual Cards */
+.D {
+  width: 235px;
+  max-width: 100%;
+  min-height: 110px;
+  padding: 16px 14px;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom, rgb(84, 186, 255), rgb(0, 162, 255));
+  border: 3px solid #0b2545;
+  border-top: 8px solid #0b2545;
+  border-radius: 14px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.3s ease;
+}
+
+.D:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 25px rgba(0, 0, 0, 0.25);
+}
+
+.card-badge {
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.Hh {
+  text-align: center;
+  color: #0b2545; 
+  font-size: 17px;
+  font-weight: 600;
+  margin: 4px 0 0;
+}
+
+/* Smooth fade-in for JS dropdown elements */
+.dropdown-box, .dropdown-img {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Footer Strip */
+.footer-strip {
+  background-color: #0b2545;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  border-top: 3px solid #00a2ff;
+  font-size: 14px;
+}
+
+.footer-strip p {
+  margin: 4px 0;
+}
+
+.source-text {
+  color: #a2e3ff;
+  font-size: 12px;
 }
